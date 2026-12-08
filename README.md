@@ -6,18 +6,19 @@ I turn data into knowledge for agriculture and livestock. My work sits where Art
 
 📍 MA → MS → RS · Turning ideas into code since 2013
 
+### 📊 GitHub statistics
+
+<div align="left">
+<img height="150em" src="./profile/stats.svg" alt="Mário de Araújo Carvalho's GitHub Stats" />
+<img height="150em" src="./profile/top-langs.svg" alt="Top Languages" />
+</div>
+
 ### 🔬 Research interests
 
 - **Deep Active Learning** for precision agriculture (PhD research)
 - **Computer Vision & Remote Sensing**: tree mapping, weed and crop classification, burned-area mapping
 - **Multimodal models & LLMs** applied to agriculture and health
 - **Data engineering & validation** for scientific and public-policy platforms
-
-### 🏆 Highlights
-
-- 🥇 **Best Full Paper Award**, I Workshop on Computing Applied to Neglected Tropical Diseases (CADTN), SBCAS 2026 ([paper](https://doi.org/10.5753/sbcas_estendido.2026.26536) · [code](https://github.com/MarioCarvalhoBr/multimodal-ntd-classifier))
-- 📄 *Decision support system to evaluate the socioeconomic impact of agrarian reform in Brazil*, International Transactions in Operational Research, 2026 ([DOI](https://doi.org/10.1111/itor.70293))
-- 📄 *A deep learning-based mobile application for tree species mapping in RGB images*, International Journal of Applied Earth Observation and Geoinformation, 2022
 
 ### 🚀 Selected projects
 
@@ -68,13 +69,6 @@ I turn data into knowledge for agriculture and livestock. My work sits where Art
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
 
-### 📊 GitHub statistics
-
-<div align="left">
-<img height="150em" src="./profile/stats.svg" alt="Mário de Araújo Carvalho's GitHub Stats" />
-<img height="150em" src="./profile/top-langs.svg" alt="Top Languages" />
-</div>
-
 ### 🎓 Education
 
 - **2023 – present**: PhD in Computer Science, [UFMS](https://www.ufms.br/), Campo Grande, MS
@@ -86,7 +80,7 @@ I turn data into knowledge for agriculture and livestock. My work sits where Art
 ### 📫 Find me
 
 [![Embrapa](https://img.shields.io/badge/Embrapa-Profile-00A859?style=flat-square)](https://www.embrapa.br/equipe/-/empregado/364908/mario-de-araujo-carvalho)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-mariodearaujocarvalho-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mariodearaujocarvalho/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-mariocarvalhobr-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mariocarvalhobr/)
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=tzjsU90AAAAJ)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--8097--6729-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0000-0002-8097-6729)
 [![ResearchGate](https://img.shields.io/badge/ResearchGate-Mario--Carvalho--11-00CCBB?style=flat-square&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Mario-Carvalho-11)
