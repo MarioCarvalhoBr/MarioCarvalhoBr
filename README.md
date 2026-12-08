@@ -1,6 +1,6 @@
 ## Hi, I'm Mário de Araújo Carvalho 👋
 
-**Data Science Researcher at [Embrapa Pecuária Sul](https://www.embrapa.br/pecuaria-sul)** (Bagé, RS, Brazil) · **PhD candidate in Computer Science at [UFMS](https://www.ufms.br/)**
+**Data Science Researcher at [Embrapa Pecuária Sul](https://www.embrapa.br/pecuaria-sul)** (RS, Brazil) · **PhD candidate in Computer Science at [UFMS](https://www.ufms.br/)**
 
 I turn data into knowledge for agriculture and livestock. My work sits where Artificial Intelligence meets the field: deep learning and computer vision on drone and satellite imagery, deep active learning for precision agriculture, multimodal models, LLMs, and the data pipelines and decision-support systems that make them useful in practice.
 
