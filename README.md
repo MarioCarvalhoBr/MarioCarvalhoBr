@@ -4,8 +4,6 @@
 
 I turn data into knowledge for agriculture and livestock. My work sits where Artificial Intelligence meets the field: deep learning and computer vision on drone and satellite imagery, deep active learning for precision agriculture, multimodal models, LLMs, and the data pipelines and decision-support systems that make them useful in practice.
 
-📍 MA → MS → RS · Turning ideas into code since 2013
-
 ### 📊 GitHub statistics
 
 <div align="left">
@@ -19,16 +17,6 @@ I turn data into knowledge for agriculture and livestock. My work sits where Art
 - **Computer Vision & Remote Sensing**: tree mapping, weed and crop classification, burned-area mapping
 - **Multimodal models & LLMs** applied to agriculture and health
 - **Data engineering & validation** for scientific and public-policy platforms
-
-### 🚀 Selected projects
-
-| Project | Description |
-|---|---|
-| [multimodal-ntd-classifier](https://github.com/MarioCarvalhoBr/multimodal-ntd-classifier) | Benchmark of CNN and vision-language models for parasite microscopy classification, with a PWA demo |
-| [data_validate](https://github.com/AdaptaBrasil/data_validate) | Multilingual spreadsheet validator for the AdaptaBrasil MCTI climate-adaptation platform |
-| [TerraSurvey](https://github.com/MarioCarvalhoBr/TerraSurvey) | Offline-first PWA for field data collection, used in agrarian-reform impact studies |
-| [ToFormy](https://github.com/ToFormy/ToFormy) | Framework for building offline data-collection forms |
-| [Sheetwise](https://github.com/MarioCarvalhoBr/Sheetwise) | Desktop tool for spreadsheet analysis in Python |
 
 ### 🧰 Tech stack
 
